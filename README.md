@@ -79,7 +79,7 @@ I'm open to software engineering internships, particularly in backend, systems a
 
 | Project | Engineering Focus |
 | :--- | :--- |
-| **[FitVision](https://github.com/Poornesh666/fitvision)** | Full-Stack AI Workout Logger, Calorie Predictor & CV Form Analyzer -- asynchronous MediaPipe BlazePose + OpenCV pipeline + Context-Grounded 2-Way AI Coach(Gemini 2.5 Flash) + Customed tuned ANN for Calorie Prediction cum Weight Change trend |
+| **[FitVision](https://github.com/Poornesh666/fitvision)** | Full-Stack AI Workout Logger, Calorie Predictor & CV Form Analyzer -- asynchronous MediaPipe BlazePose + OpenCV pipeline + Context-Grounded 2-Way AI Coach(Gemini 2.5 Flash) + Custom trained ANN for Calorie Prediction & Weight Change trend |
 | **[Job Application Copilot](https://github.com/Poornesh666/job-application-copilot)** | AI-Powered Resume–Job Matching System -- fine-tuned 22.7M-parameter MiniLM cross-encoder for three-class job-fit classification. |
 | **[Enterprise RAG Assistant](https://github.com/Poornesh666/enterprise-rag-assistant)** | Document ingestion, retrieval-augmented generation, citation-aware responses and conversation memory using Python, FastAPI, LangChain and ChromaDB. |
 | **[FlowForge](https://github.com/Poornesh666/FlowForge)** | Project and issue management system with task workflows, assignment strategies and REST APIs using Java, Spring Boot and PostgreSQL. |
