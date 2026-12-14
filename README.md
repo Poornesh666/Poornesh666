@@ -39,7 +39,7 @@ I'm open to software engineering internships, particularly in backend, systems a
 
 ### Backend & Software Engineering
 
-<img src="https://skillicons.dev/icons?i=fastapi,spring,hibernate,maven&theme=dark" alt="FastAPI, Spring, Hibernate, Maven"/>
+<img src="https://skillicons.dev/icons?i=fastapi,spring,hibernate&theme=dark" alt="FastAPI, Spring, Hibernate, Maven"/>
 
 ![REST APIs](https://img.shields.io/badge/REST_APIs-312E81?style=flat-square) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square) ![TCP Sockets](https://img.shields.io/badge/TCP_Sockets-334155?style=flat-square) ![Multithreading](https://img.shields.io/badge/Multithreading-334155?style=flat-square)
 
@@ -81,8 +81,8 @@ I'm open to software engineering internships, particularly in backend, systems a
 
 | Project | Engineering Focus |
 | :--- | :--- |
-| **[FitVision](https://github.com/Poornesh666/fitvision)** | Fitness and computer vision |
-| **[Job Application Copilot](https://github.com/Poornesh666/job-application-copilot)** | AI-assisted job application workflows |
+| **[FitVision](https://github.com/Poornesh666/fitvision)** | Full-Stack AI Workout Logger, Calorie Predictor & CV Form Analyzer -- asynchronous MediaPipe BlazePose + OpenCV pipeline + Context-Grounded 2-Way AI Coach(Gemini 2.5 Flash) + Customed tuned ANN for Calorie Prediction cum Weight Change trend |
+| **[Job Application Copilot](https://github.com/Poornesh666/job-application-copilot)** | AI-Powered Resume–Job Matching System -- fine-tuned 22.7M-parameter MiniLM cross-encoder for three-class job-fit classification. |
 | **[Enterprise RAG Assistant](https://github.com/Poornesh666/enterprise-rag-assistant)** | Document ingestion, retrieval-augmented generation, citation-aware responses and conversation memory using Python, FastAPI, LangChain and ChromaDB. |
 | **[FlowForge](https://github.com/Poornesh666/FlowForge)** | Project and issue management system with task workflows, assignment strategies and REST APIs using Java, Spring Boot and PostgreSQL. |
 | **[R AMR Analysis](https://github.com/Poornesh666/R_AMR_Analysis)** | Interactive antimicrobial resistance trend analysis using R, Shiny and linear mixed-effects models. |
