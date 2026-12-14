@@ -13,7 +13,6 @@
 ![Education](https://img.shields.io/badge/VIT-Vellore-6D28D9?style=flat-square)
 ![CGPA](https://img.shields.io/badge/CGPA-9.52%2F10-7C3AED?style=flat-square)
 ![Availability](https://img.shields.io/badge/Open%20to-SWE%20Internships-238636?style=flat-square)
-![Profile views](https://komarev.com/ghpvc/?username=Poornesh666&style=flat-square&color=7C3AED)
 
 </div>
 
