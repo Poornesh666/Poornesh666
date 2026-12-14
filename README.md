@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:4C1D95,100:7C3AED&text=Poornesh%20Ganji&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Software%20Engineering%20%7C%20Backend%20%7C%20Applied%20AI&descSize=15&descAlignY=59&animation=fadeIn" alt="Poornesh Ganji"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:4C1D95,100:7C3AED&text=Poornesh&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Software%20Engineering%20%7C%20Backend%20%7C%20Applied%20AI&descSize=15&descAlignY=59&animation=fadeIn" alt="Poornesh Ganji"/>
 
 <a href="https://github.com/Poornesh666"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;Exploring+Scalable+System+Design;Engineering+AI-Powered+Applications;Solving+Problems+with+Code" alt="Engineering interests"/></a>
 
@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm **Poornesh Ganji**, an Integrated M.Tech Software Engineering student at **VIT Vellore**, with a CGPA of **9.52/10**.
+I'm **Poornesh**, an Integrated M.Tech Software Engineering student at **VIT Vellore**, with a CGPA of **9.52/10**.
 
 My interests lie at the intersection of backend engineering, systems programming and applied artificial intelligence. I enjoy designing APIs, working with databases, exploring concurrent systems and integrating machine learning into practical software solutions.
 
