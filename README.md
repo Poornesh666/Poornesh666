@@ -152,7 +152,7 @@ I practice algorithmic problem solving with an emphasis on recognizing patterns,
 
 Open to internships, engineering collaborations and meaningful technical conversations.
 
-[LinkedIn](https://www.linkedin.com/in/poornesh-ganji-244514274/) · [Email](mailto:poornesh.ganji3@gmail.com) · [GitHub](https://github.com/Poornesh666)
+[LinkedIn](https://www.linkedin.com/in/poornesh-ganji-244514274/) · [Email](mailto:poornesh.ganji3@gmail.com) 
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:0D1117,50:4C1D95,100:7C3AED" alt="Footer"/>
 
