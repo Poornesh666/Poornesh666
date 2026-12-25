@@ -10,7 +10,7 @@
 </p>
 
 ![Education](https://img.shields.io/badge/VIT-Vellore-6D28D9?style=flat-square)
-![CGPA](https://img.shields.io/badge/CGPA-9.52%2F10-7C3AED?style=flat-square)
+![CGPA](https://img.shields.io/badge/CGPA-9.50%2F10-7C3AED?style=flat-square)
 ![Availability](https://img.shields.io/badge/Open%20to-SWE%20Internships-238636?style=flat-square)
 
 </div>
@@ -33,7 +33,7 @@ I'm open to software engineering internships, particularly in backend, systems a
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,r,js&theme=dark" alt="Python, C++, C, Java, R, JavaScript"/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,r,js&theme=dark" alt="Python, Java, C++, R, JavaScript"/>
 
 ### Backend & Software Engineering
 
